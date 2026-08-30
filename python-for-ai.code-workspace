@@ -1,0 +1,28 @@
+{
+	"folders": [
+		{
+			"name": "python-for-ai",
+			"path": "."
+		},
+		{
+			"name": "People Counter",
+			"path": "../../People Counter"
+		},
+		{
+			"name": "CounterTracker_proj",
+			"path": "../../CounterTracker_proj"
+		},
+		{
+			"path": "../Expense Tracker"
+		},
+		{
+			"path": "../Basic Alarm Clock"
+		},
+		{
+			"path": "../../TrainingLLMSProject"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "People Counter"
+	}
+}
